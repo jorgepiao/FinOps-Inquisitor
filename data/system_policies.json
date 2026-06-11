@@ -1,0 +1,32 @@
+{
+  "company": "Auditor Financiero Adversario",
+  "budget_period": "monthly",
+  "budget_limit_usd": 1200.0,
+  "budget_alert_threshold_pct": 80,
+  "models_allowed": [
+    "gpt-4o",
+    "gpt-4o-mini",
+    "claude-3.5-sonnet",
+    "claude-3-haiku",
+    "llama-3-8b"
+  ],
+  "cost_reduction_directives": {
+    "target_savings_pct": 40,
+    "prefer_cache_when_latency_tolerance_ms": 500,
+    "allow_model_degradation": true,
+    "allow_shutdown_non_critical": true,
+    "min_uptime_required_pct": 99.5
+  },
+  "quality_constraints": {
+    "max_acceptable_latency_ms": 2000,
+    "min_accuracy_threshold": 0.92,
+    "critical_nodes": [
+      "risk-analysis-engine",
+      "compliance-checker"
+    ]
+  },
+  "escalation_rules": {
+    "auto_escalate_if_savings_above_pct": 50,
+    "require_human_if_degradation_affects_critical": true
+  }
+}
